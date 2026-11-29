@@ -12,6 +12,6 @@
   "region": "us-west-2",
   "replicas": 5,
   "service": "infra",
-  "timeoutMs": 800,
-  "version": "1.0.1597"
+  "timeoutMs": 700,
+  "version": "1.0.1598"
 }
