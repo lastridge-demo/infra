@@ -6,12 +6,12 @@
     "cdnAssets": true,
     "darkMode": true,
     "rateLimitV2": true,
-    "sessionRestore": true,
+    "sessionRestore": false,
     "taxPreview": false
   },
   "region": "us-west-2",
   "replicas": 4,
   "service": "infra",
-  "timeoutMs": 800,
-  "version": "1.0.1627"
+  "timeoutMs": 400,
+  "version": "1.0.1628"
 }
