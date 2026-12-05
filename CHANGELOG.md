@@ -1714,3 +1714,4 @@
 - 1.0.1712: infra(rds): raise storage autoscaling ceiling
 - 1.0.1713: infra: apply rds storage change
 - 1.0.1714: infra(cdn): add /assets cache rule
+- 1.0.1715: infra: apply cdn rule
