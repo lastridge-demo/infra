@@ -13,5 +13,5 @@
   "replicas": 6,
   "service": "infra",
   "timeoutMs": 300,
-  "version": "1.0.1717"
+  "version": "1.0.1718"
 }
