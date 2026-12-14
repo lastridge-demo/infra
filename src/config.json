@@ -5,13 +5,13 @@
     "batchIngest": true,
     "cdnAssets": true,
     "darkMode": false,
-    "rateLimitV2": true,
+    "rateLimitV2": false,
     "sessionRestore": false,
     "taxPreview": true
   },
   "region": "us-west-2",
-  "replicas": 2,
+  "replicas": 5,
   "service": "infra",
-  "timeoutMs": 800,
-  "version": "1.0.1876"
+  "timeoutMs": 900,
+  "version": "1.0.1877"
 }
