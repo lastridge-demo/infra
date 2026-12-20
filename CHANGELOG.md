@@ -1998,3 +1998,4 @@
 - 1.0.1996: infra(rds): raise storage autoscaling ceiling
 - 1.0.1997: infra: apply rds storage change
 - 1.0.1998: infra(cdn): add /assets cache rule
+- 1.0.1999: infra: apply cdn rule
