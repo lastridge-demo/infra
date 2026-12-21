@@ -2013,3 +2013,4 @@
 - 1.0.2011: infra: apply cdn rule
 - 1.0.2012: infra(rds): raise storage autoscaling ceiling
 - 1.0.2013: infra: apply rds storage change
+- 1.0.2014: infra(cdn): add /assets cache rule
