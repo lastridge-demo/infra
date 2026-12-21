@@ -2021,3 +2021,4 @@
 - 1.0.2019: infra: apply cdn rule
 - 1.0.2020: infra(rds): raise storage autoscaling ceiling
 - 1.0.2021: infra: apply rds storage change
+- 1.0.2022: infra(cdn): add /assets cache rule
