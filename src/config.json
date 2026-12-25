@@ -10,8 +10,8 @@
     "taxPreview": true
   },
   "region": "us-west-2",
-  "replicas": 3,
+  "replicas": 4,
   "service": "infra",
   "timeoutMs": 300,
-  "version": "1.0.2088"
+  "version": "1.0.2089"
 }
