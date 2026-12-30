@@ -2190,3 +2190,4 @@
 - 1.0.2188: infra(cdn): add /assets cache rule
 - 1.0.2189: infra: apply cdn rule
 - 1.0.2190: infra(rds): raise storage autoscaling ceiling
+- 1.0.2191: infra: apply rds storage change
