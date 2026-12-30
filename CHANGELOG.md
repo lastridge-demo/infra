@@ -2184,3 +2184,4 @@
 - 1.0.2182: infra(cdn): add /assets cache rule
 - 1.0.2183: infra: apply rds storage change
 - 1.0.2184: infra(cdn): add /assets cache rule
+- 1.0.2185: infra: apply cdn rule
